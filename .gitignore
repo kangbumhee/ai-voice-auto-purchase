@@ -1,0 +1,29 @@
+# API 키, 비밀번호 등 민감 정보
+.env
+.env.local
+*.json
+!package.json
+
+# 직접 만든 설정/데이터 (민감)
+# user_memory.json, app_config.json 등은 *.json으로 이미 제외됨
+
+# 의존성
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# DB (구매 이력)
+*.db
+
+# 로그, 캐시
+*.log
+.cache/
+.DS_Store
+
+# 프로파일/세션
+user_profile.json
+session_handle.json
+
+# 백업 폴더
+backup_*/
